@@ -1,6 +1,6 @@
 During development, several tests are created to test both hardware and software.
 
-The `tests` folder contains several HTML files. Each file is a standalone test suite. To run one of the tests, create a new application in the Evothings Workbench. Copy the files from the `libs` folder and place them in the root directory. Also copy one of the HTML files and place them in the root directory of the application and rename it to `index.html`. 
+The [tests](https://github.com/nbezembinder1/nbezembinder1.github.io/blob/master/dialog/tests) folder contains several HTML files. Each file is a standalone test suite. To run one of the tests, create a new application in the Evothings Workbench. Copy the files from the [libs](https://github.com/nbezembinder1/nbezembinder1.github.io/blob/master/dialog/libs) folder and place them in the root directory. Also copy one of the HTML files and place them in the root directory of the application and rename it to `index.html`. 
 
 ## Iot Sensor Test
 The file `iotsensor.html` contains the following options to test the [IoT Sensor Development Kit](http://www.dialog-semiconductor.com/iotsensor):
