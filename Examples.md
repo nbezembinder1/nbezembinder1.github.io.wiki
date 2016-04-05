@@ -6,12 +6,12 @@ You can run the examples on your smartphone using the source code on this GitHub
 
 The URLs in the application open the Evothings Viewer using the `evo:` URL scheme. The Viewer application then runs the application using the `html:` scheme.
 
-TODO: Add application screenshots
+In order to run the application your smartphone must run either Android 4.3 (or higher) or iOS 7+
 
 <table>
     <tr valign="top">
         <td width="33%">Blinky<br><a href="/nbezembinder1/nbezembinder1.github.io/wiki/Examples/blinky"><img width="133" src="https://nbezembinder1.github.io/dialog/apps/screenshots/blinky.png"></a></td>
         <td width="33%">Beacons<br><a href="/nbezembinder1/nbezembinder1.github.io/wiki/Examples/beacons"><img width="133" src="https://nbezembinder1.github.io/dialog/apps/screenshots/beacons.png"></a></td>
-        <td width="33%">IoT Sensor<br><a href="/nbezembinder1/nbezembinder1.github.io/wiki/Examples/iotsensor"><img width="133" src="https://monikaingamerland.files.wordpress.com/2012/05/1637940-1621776_inky_large.png"></a></td>
+        <td width="33%">IoT Sensor<br><a href="/nbezembinder1/nbezembinder1.github.io/wiki/Examples/iotsensor"><img width="133" src="https://nbezembinder1.github.io/dialog/apps/screenshots/iotsensor.png"></a></td>
     </tr>
 </table>
