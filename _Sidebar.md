@@ -1,0 +1,1 @@
+[[[http://www.dialog-semiconductor.com/sites/default/files/da1458x_0.jpg|alt="DA1458x"|height=210px|width=210px]]](http://www.dialog-semiconductor.com)
