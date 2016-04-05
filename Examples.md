@@ -10,8 +10,8 @@ TODO: Add application screenshots
 
 <table>
     <tr valign="top">
-        <td width="33%">Blinky<br><a href="/nbezembinder1/nbezembinder1.github.io/wiki/Examples/blinky"><img width="133" src="http://vignette1.wikia.nocookie.net/pacman/images/7/7a/Blinky.png/revision/20110301032730"></a></td>
-        <td width="33%">Beacons<br><a href="/nbezembinder1/nbezembinder1.github.io/wiki/Examples/beacons"><img width="133" src="http://vignette1.wikia.nocookie.net/pacman/images/1/17/Pinky.png/revision/latest?cb=20140323211040"></a></td>
+        <td width="33%">Blinky<br><a href="/nbezembinder1/nbezembinder1.github.io/wiki/Examples/blinky"><img width="133" src="https://nbezembinder1.github.io/dialog/apps/screenshots/blinky.png"></a></td>
+        <td width="33%">Beacons<br><a href="/nbezembinder1/nbezembinder1.github.io/wiki/Examples/beacons"><img width="133" src="https://nbezembinder1.github.io/dialog/apps/screenshots/beacons.png"></a></td>
         <td width="33%">IoT Sensor<br><a href="/nbezembinder1/nbezembinder1.github.io/wiki/Examples/iotsensor"><img width="133" src="https://monikaingamerland.files.wordpress.com/2012/05/1637940-1621776_inky_large.png"></a></td>
     </tr>
 </table>
