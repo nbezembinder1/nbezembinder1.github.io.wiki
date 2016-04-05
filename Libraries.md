@@ -1,5 +1,3 @@
-# Libraries
-
 This [libs](https://github.com/nbezembinder1/nbezembinder1.github.io/blob/master/dialog/libs) folder contains several JavaScript libraries used or created during the project. 
 
 ## easyble
