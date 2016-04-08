@@ -55,7 +55,7 @@ TODO: Add information about loading the correct firmware on the device.
 
 <img src="https://nbezembinder1.github.io/dialog/apps/screenshots/iotsensor.png" style="float:left" align="left" width="133" />
 
-This application demonstrates the function of the [DA14583 IoT Sensor](http://www.dialog-semiconductor.com/iotsensor). The IoT Sensor provides the means to gather and process sensor data among six different sensors.
+This application demonstrates the functionality of the [DA14583 IoT Sensor](http://www.dialog-semiconductor.com/iotsensor). The IoT Sensor provides the means to gather and process sensor data among six different sensors.
 
 ```
 BMI160 – 3 axis inertial sensor (accelerometer and gyroscope)
