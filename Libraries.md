@@ -10,4 +10,4 @@ JavaScript library used to communicate with the [IoT Sensor Development Kit](htt
 
 Refer to the [README](https://github.com/nbezembinder1/nbezembinder1.github.io/blob/master/dialog/libs/evothings/iotsensor) for more information and example code.
 
-Documentation for the IoT Sensor library can be found on [github.io](http://nbezembinder1.github.io/dialog/docs/iotsensor-library/index.html). You can also generate the HTML documentation yourself, see the [documentation wiki](/nbezembinder1/nbezembinder1/wiki/Documentation) for more information.
+Documentation for the IoT Sensor library can be found on [github.io](http://nbezembinder1.github.io/dialog/docs/index.html). You can also generate the HTML documentation yourself, see the [documentation wiki](/nbezembinder1/nbezembinder1.github.io/wiki/Documentation) for more information.
