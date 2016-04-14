@@ -11,7 +11,7 @@ npm install jsdoc
 Clone this repository and in the root folder run the following command:
 
 ```
-./node_modules/.bin/jsdoc -r ./libs/
+./node_modules/.bin/jsdoc -r ./dialog/libs/
 ```
 
 By default, the generated documentation can be found in the directory `out`.
