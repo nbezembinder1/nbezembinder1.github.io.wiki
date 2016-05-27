@@ -21,7 +21,7 @@ In order to run the application your smartphone must run either Android 4.3 (or 
         <td width="33%">IoT Compass<br><a href="#compass"><img width="133" src="https://nbezembinder1.github.io/dialog/apps/screenshots/compass.png"></a></td>
     </tr>
     <tr valign="top">
-        <td width="100%" colspan="3">IoT Weather Station<br><a href="#weatherstation"><img width="196" src="https://nbezembinder1.github.io/dialog/apps/screenshots/weatherstation.png"></a></td>
+        <td colspan="3" align="middle">IoT Weather Station<br><a href="#weatherstation"><img width = "193" src="https://nbezembinder1.github.io/dialog/apps/screenshots/weatherstation.png"></a></td>
     </tr>
 </table>
 
